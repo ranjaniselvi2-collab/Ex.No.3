@@ -158,10 +158,8 @@ Quick and efficient.
 
 The four prompting techniques were successfully applied to the AI chatbot development use case. Each technique generated different outputs based on the given instructions. Straightforward prompting provided direct answers, tabular prompting organized information, preceding question prompting generated detailed explanations, and missing word prompting completed incomplete sentences.
 
-## RESULT
-
-Thus, the different types of prompting techniques were successfully executed and evaluated using the AI chatbot development use case.
 
 # Result: 
+
 Thus the Prompts were exected succcessfully.
 
